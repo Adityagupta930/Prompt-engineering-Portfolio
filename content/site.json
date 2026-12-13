@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "title": "Dr. Arjun Mehta — Physics Teacher",
+    "description": "Physics teaching, research and publications of Dr. Arjun Mehta at ABC Engineering College.",
+    "footer": "Built with Next.js"
+  },
+  "theme": {
+    "primary": "#1e40af",
+    "accent": "#f59e0b",
+    "background": "light",
+    "font": "elegant",
+    "layout": "classic",
+    "rounded": true,
+    "effect3d": "globe",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Dr. Arjun Mehta",
+    "role": "Assistant Professor of Physics",
+    "institution": "ABC Engineering College",
+    "tagline": "I teach Physics with 8 years of experience, and I help students connect theory to real-world engineering.",
+    "photo": "/profile.png",
+    "email": "arjun.mehta@abcengineering.ac.in",
+    "phone": "9876543210",
+    "location": "Bengaluru, India",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/arjun-mehta-physics/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/arjunmehta"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "visible": true,
+      "body": "I am an Assistant Professor of Physics at ABC Engineering College with 8 years of teaching experience. I teach classical mechanics, electromagnetism, quantum physics, and modern physics to engineering students, and I enjoy making complex concepts clear through experiments and real-world examples.",
+      "items": []
+    },
+    {
+      "id": "research",
+      "type": "tags",
+      "title": "Research Interests",
+      "visible": true,
+      "body": "",
+      "items": [
+        "Condensed Matter Physics",
+        "Physics Education Research",
+        "Computational Physics",
+        "Materials Science"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Assistant Professor of Physics",
+          "subtitle": "ABC Engineering College",
+          "period": "2018 - Present",
+          "description": "Teach undergraduate physics courses, supervise lab sessions, and mentor final-year student projects."
+        },
+        {
+          "title": "Lecturer in Physics",
+          "subtitle": "XYZ Polytechnic",
+          "period": "2016 - 2018",
+          "description": "Taught foundation physics and mathematics to diploma students."
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Ph.D. in Physics",
+          "subtitle": "Indian Institute of Technology",
+          "period": "2014 - 2018",
+          "description": "Thesis on nanomaterials for energy applications."
+        },
+        {
+          "title": "M.Sc. Physics",
+          "subtitle": "University of Mumbai",
+          "period": "2012 - 2014",
+          "description": "Specialisation in condensed matter physics."
+        }
+      ]
+    },
+    {
+      "id": "courses",
+      "type": "cards",
+      "title": "Courses I Teach",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Engineering Physics",
+          "description": "Mechanics, optics and electromagnetism for first-year engineering students.",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester 1"
+          ]
+        },
+        {
+          "title": "Modern Physics",
+          "description": "Quantum mechanics, relativity and nuclear physics fundamentals.",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester 3"
+          ]
+        },
+        {
+          "title": "Physics Laboratory",
+          "description": "Hands-on experiments in optics, electricity and modern physics.",
+          "link": "",
+          "tags": [
+            "Lab",
+            "All semesters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "Publications",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Nanostructured Materials for Solar Energy Conversion",
+          "subtitle": "Journal of Materials Science",
+          "year": "2023",
+          "link": ""
+        },
+        {
+          "title": "Active Learning in Introductory Physics Courses",
+          "subtitle": "Physics Education Research Conference",
+          "year": "2021",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "highlights",
+      "type": "stats",
+      "title": "Highlights",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "value": "8+",
+          "label": "Years teaching"
+        },
+        {
+          "value": "1200+",
+          "label": "Students taught"
+        },
+        {
+          "value": "12",
+          "label": "Research papers"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "items": []
+    }
+  ]
+}

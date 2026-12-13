@@ -1,45 +1,67 @@
-# Aditya Gupta — Portfolio Website
+# My Portfolio Website
 
-A responsive, animated, single-page portfolio built with HTML, CSS and vanilla JavaScript.
+This is a Next.js website built in the Coderooms Portfolio Lab. Your texts, sections, colours and layout
+come from **`content/site.json`**; the design and pages are in `components/` and `app/`.
 
-## Included
-- Responsive navigation and mobile menu
-- Dark / light theme toggle
-- Animated hero composition and scroll reveals
-- About, skills, selected projects, experience, education, certifications and contact sections
-- Contact form that opens the visitor's email application
+## Put it on GitHub
 
-## Run locally
-1. Extract the ZIP.
-2. Open `index.html` in a modern browser.
-3. For a local development server, open the folder in VS Code and use Live Server, or run `python -m http.server 8000` from this directory and visit `http://localhost:8000`.
+1. Unzip this folder on your laptop.
+2. Go to <https://github.com/new>, give the repository a name (for example `my-portfolio`),
+   keep it **Public** or **Private**, and click **Create repository**.
+   Do not tick "Add a README".
+3. Either:
+   - **Without Git installed:** on the new repository page click **"uploading an existing file"**,
+     drag in *all the files and folders inside* the unzipped folder, then click **Commit changes**.
+   - **With Git installed:** open a terminal in the unzipped folder and run:
 
-## Personalize before publishing
-Search the project for these placeholders and replace them:
-- `your.email@example.com` — your real email address (appears in `index.html` and `script.js`)
-- `Add exact dates` — Edunet Foundation employment dates
-- `Add year` — B.Tech graduation year
-- Add your LinkedIn and GitHub links to the navigation/contact section if desired.
-- Add a real resume PDF and link a download button when you provide the file.
-- Replace “Request project details” links with actual GitHub repository or live-demo URLs.
-- Add verified certifications only.
+     ```bash
+     git init
+     git add .
+     git commit -m "My portfolio"
+     git branch -M main
+     git remote add origin https://github.com/<your-username>/my-portfolio.git
+     git push -u origin main
+     ```
 
-## Deploy
-### GitHub Pages
-1. Create a GitHub repository, e.g. `aditya-gupta-portfolio`.
-2. Upload `index.html`, `style.css`, `script.js`, and this README.
-3. In repository Settings → Pages, select the `main` branch and `/ (root)`.
-4. Save and wait for the published URL.
+## Host it on Vercel
 
-### Netlify
-1. Sign in to Netlify.
-2. Choose Add new site → Deploy manually.
-3. Drag the extracted project folder into the deployment area.
+1. Go to <https://vercel.com> and **Sign up / Log in with GitHub**.
+2. Click **Add New... -> Project**, find your `my-portfolio` repository and click **Import**.
+3. Vercel detects **Next.js** automatically. Do not change any settings; click **Deploy**.
+4. After about a minute you get a public link like `https://my-portfolio-xyz.vercel.app`.
 
-### Vercel
-1. Push the project to GitHub.
-2. Import the repository in Vercel.
-3. Choose the static site defaults and deploy.
+Every time you change a file on GitHub (for example `content/site.json`), Vercel rebuilds the site
+automatically within a minute.
 
-## Accuracy note
-The three project summaries are based on project topics previously discussed: AI Automotive Safety System, Fruit Ripeness Detection, and AI Research Paper Automation. Confirm each description matches the final implementation before publishing. No unverified performance metrics, dates, awards, or credentials have been added.
+## Change things later
+
+This is a normal Next.js project (App Router, plain JavaScript and CSS). You can change any file:
+
+- `content/site.json` – your texts, sections, colours and layout choices
+- `components/` – the building blocks of the page (`Site.jsx` renders the page, `Hero3D.jsx` the 3D header)
+- `app/` – pages (`app/page.jsx` is the home page, `app/<name>/page.jsx` is `/<name>`), `layout.jsx` and `globals.css`
+
+Installed packages you can use: `react`, `next`, `three`, `@splinetool/runtime`, `framer-motion`, `lucide-react`.
+
+
+- **Text and sections:** edit `content/site.json` on GitHub (click the file, then the pencil icon).
+- **Your photo:** put the image in the `public` folder (for example `public/profile.jpg`) and set
+  `"photo": "/profile.jpg"` in `content/site.json`.
+- **Section types you can use:** `text`, `tags`, `timeline`, `cards`, `list`, `stats`, `contact`.
+- **Theme:** `layout` can be `classic`, `centered` or `split`; `background` can be `light` or `dark`;
+  `font` can be `modern`, `classic`, `elegant` or `mono`.
+- **3D header:** `effect3d` can be `none`, `particles`, `globe`, `waves` or `shapes` (an animated
+  three.js background in your colours), or `spline` to show a 3D scene from spline.design (the kind
+  used by 21st.dev 3D components): put the scene URL in `"spline"`, for example
+  `https://prod.spline.design/<id>/scene.splinecode` or `https://my.spline.design/<name>`.
+
+## Run it on your laptop (optional)
+
+Needs Node.js 20 or newer:
+
+```bash
+npm install
+npm run dev
+```
+
+Then open <http://localhost:3000>.
